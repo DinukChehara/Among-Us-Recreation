@@ -25,11 +25,6 @@ animations = [{
 "name": &"idle",
 "speed": 5.0
 }, {
-"frames": [],
-"loop": 1,
-"name": &"up",
-"speed": 5.0
-}, {
 "frames": [{
 "duration": 1.0,
 "texture": ExtResource("1_ivps1")
@@ -69,7 +64,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"walk",
-"speed": 30.0
+"speed": 25.0
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_4mmb3"]
@@ -81,7 +76,8 @@ metadata/_edit_group_ = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1685640188]
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_4mmb3")
-animation = &"idle"
+animation = &"walk"
+frame_progress = 0.62574685
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1516417776]
 scale = Vector2(3.5, 3.5)
